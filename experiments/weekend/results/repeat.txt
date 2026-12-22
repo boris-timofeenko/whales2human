@@ -1,5 +1,5 @@
-all, weekend                   dates 17 of  57  +1.2% (-7.2 to +10.3)  p lower 0.5910
-all, Sunday                    dates 10 of  57  +4.0% (-8.1 to +17.7)  p lower 0.7387
-2018 to 2020, weekend          dates 16 of  53  +1.5% (-7.0 to +10.8)  p lower 0.6145
-1981 to 1995, weekend          dates  1 of   4  -3.9% (-26.6 to +25.9)  p lower 0.5986
-by day, Monday first, Count % ['-1 (n 7)', '-9 (n 8)', '-0 (n 9)', '+5 (n 8)', '+4 (n 8)', '-3 (n 7)', '+3 (n 10)']
+all, weekend                   dates 17 of  62  +1.2% (-6.6 to +9.5)  p lower 0.5967
+all, Sunday                    dates 10 of  62  +3.9% (-7.4 to +16.6)  p lower 0.7471
+2018 to 2020, weekend          dates 16 of  58  +1.5% (-6.4 to +10.1)  p lower 0.6159
+1981 to 1995, weekend          dates  1 of   4  -3.9% (-26.7 to +26.0)  p lower 0.6067
+by day, Monday first, Count % ['-1 (n 7)', '-9 (n 9)', '+0 (n 11)', '+5 (n 8)', '+3 (n 10)', '-3 (n 7)', '+3 (n 10)']

@@ -1,2 +1,2 @@
-all, weekend dates 57 blocks 9 calls 6167 | 0% found 0.06, 3% found 0.18, 5% found 0.30, 8% found 0.56, 10% found 0.73
-all, Sunday dates 57 blocks 9 calls 6167 | 0% found 0.04, 3% found 0.14, 5% found 0.26, 8% found 0.46, 10% found 0.57
+all, weekend dates 62 blocks 10 calls 6576 | 0% found 0.05, 3% found 0.19, 5% found 0.33, 8% found 0.60, 10% found 0.79
+all, Sunday dates 62 blocks 10 calls 6576 | 0% found 0.06, 3% found 0.17, 5% found 0.29, 8% found 0.52, 10% found 0.65

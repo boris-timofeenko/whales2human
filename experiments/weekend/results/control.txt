@@ -1,2 +1,2 @@
-weekend: Dominica and the Caribbean -2.2%, p lower 0.1599; Pacific -4.6%; difference +2.5 points, p lower 0.7747
-Sunday: Dominica and the Caribbean -1.5%, p lower 0.3085; Pacific +0.7%; difference -2.2 points, p lower 0.3098
+weekend: Dominica and the Caribbean -2.2%, p lower 0.1595; Pacific -4.6%; difference +2.5 points, p lower 0.7794
+Sunday: Dominica and the Caribbean -1.5%, p lower 0.3079; Pacific +0.7%; difference -2.2 points, p lower 0.3109

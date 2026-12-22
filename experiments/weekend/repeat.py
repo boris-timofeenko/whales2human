@@ -17,6 +17,7 @@ d = d[(d.Year <= 1995) | (d.Year >= 2018)]
 d = d[(d.NumClicks >= 2) & (d.TotalDur > 0)].copy()
 d["date"] = pd.to_datetime(dict(year=d.Year, month=d.Month, day=d.Day), errors="coerce")
 d = d.dropna(subset=["date"])
+d["LocName"] = d.LocName.fillna("no place")  # nine dates have no place name
 d["Count"] = np.log(d.NumClicks)
 r = d.groupby(["LocName", "Year", "date"]).agg(Count=("Count", "mean"), n=("Count", "size")).reset_index()
 r = r[r.n >= 5]
