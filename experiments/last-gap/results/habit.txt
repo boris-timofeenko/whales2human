@@ -1,0 +1,10 @@
+disputed rows left out 98
+calls 2414 recordings 125
+Ending     0-  10 s apart: same caller +0.320  another -0.023  difference +0.343  above 0 on 10 of 14 dates  p against shuffled labels 0.005  pairs 3069 and 3703
+Ending    10-  30 s apart: same caller +0.158  another -0.060  difference +0.218  above 0 on 9 of 14 dates  p against shuffled labels 0.005  pairs 5094 and 6124
+Ending    30- 100 s apart: same caller +0.029  another -0.060  difference +0.090  above 0 on 8 of 13 dates  p against shuffled labels 0.015  pairs 8764 and 13722
+Ending   100-1000 s apart: same caller -0.085  another -0.037  difference +0.056  above 0 on 4 of 6 dates  p against shuffled labels 0.124  pairs 30575 and 54380
+Opening    0-  10 s apart: same caller +0.660  another +0.217  difference +0.443  above 0 on 13 of 14 dates  p against shuffled labels 0.005  pairs 3069 and 3703
+Opening   10-  30 s apart: same caller +0.457  another +0.160  difference +0.297  above 0 on 12 of 14 dates  p against shuffled labels 0.005  pairs 5094 and 6124
+Opening   30- 100 s apart: same caller +0.013  another +0.105  difference -0.093  above 0 on 6 of 13 dates  p against shuffled labels 0.945  pairs 8764 and 13722
+Opening  100-1000 s apart: same caller +0.178  another +0.295  difference -0.093  above 0 on 2 of 6 dates  p against shuffled labels 0.935  pairs 30575 and 54380

@@ -1,0 +1,7 @@
+L1 Pacific, 4 clicks: opening minus last +0.225  p 0.0372  dates 17  above 0 on 12
+L1 Pacific, 5 to 10 clicks: opening minus last +0.164  p 0.0010  dates 19  above 0 on 16
+L3 L4 Pacific, Ending: dates 9% of variance; near minus far +0.191  p 0.0065  dates 28
+L3 L4 Pacific, Opening: dates 6% of variance; near minus far +0.291  p 0.0002  dates 28
+L1 Mediterranean, 4 clicks: opening minus last +0.300  p 0.0002  dates 60  above 0 on 50
+L3 L4 Mediterranean, Ending: dates 36% of variance; near minus far +0.035  p 0.4916  dates 57
+L3 L4 Mediterranean, Opening: dates 30% of variance; near minus far +0.397  p 0.0002  dates 57

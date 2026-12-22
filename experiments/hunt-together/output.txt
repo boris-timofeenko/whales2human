@@ -1,0 +1,108 @@
+$ hunt_together.py clall.txt --plan
+  sw14_119: 1 pairs, 7 pair hours, 6 away from shared clicks
+  sw15_061: 1 pairs, 6 pair hours, 3 away from shared clicks
+  sw15_078: 4 pairs, 12 pair hours, 9 away from shared clicks
+  sw15_090: 1 pairs, 9 pair hours, 6 away from shared clicks
+  sw15_091: 1 pairs, 7 pair hours, 4 away from shared clicks
+  sw18_140: 1 pairs, 7 pair hours, 3 away from shared clicks
+  sw21_215: 1 pairs, 8 pair hours, 7 away from shared clicks
+  sw02_254: 3 pairs, 20 pair hours, 16 away from shared clicks
+  sw19_241: 1 pairs, 22 pair hours, 3 away from shared clicks
+  sw17_182: 1 pairs, 12 pair hours, 10 away from shared clicks
+  sw17_186: 1 pairs, 13 pair hours, 12 away from shared clicks
+  joins 0% of hunts, give or take 1 min: found 9%, away from shared clicks 6%
+  joins 30% of hunts, give or take 5 min: found 89%, away from shared clicks 72%
+  joins 50% of hunts, give or take 5 min: found 100%, away from shared clicks 99%
+  joins 50% of hunts, give or take 10 min: found 90%, away from shared clicks 66%
+  joins 70% of hunts, give or take 10 min: found 99%, away from shared clicks 92%
+  joins 100% of hunts, give or take 15 min: found 96%, away from shared clicks 83%
+
+$ hunt_together.py clall.txt
+  side by side      all minutes              +0.386, chance +0.000, p 0.0002
+  side by side      away from shared clicks  +0.291, chance +0.001, p 0.0002
+  5 to 54 km apart  all minutes              -0.062, chance +0.000, p 0.8462
+  5 to 54 km apart  away from shared clicks  -0.085, chance +0.001, p 0.9132
+    sw14_119: +0.14 (+0.10)
+    sw15_061: +0.64 (+0.51)
+    sw15_078: -0.37 (-0.37), +0.47 (+nan), -0.36 (-0.37), +0.25 (+0.15)
+    sw15_090: +0.79 (+0.72)
+    sw15_091: +0.34 (+0.09)
+    sw18_140: +0.29 (-0.01)
+    sw21_215: +0.27 (+0.34)
+    sw02_254: +0.45 (+0.45), +0.63 (+0.59), +0.74 (+0.73)
+    sw19_241: +0.41 (+0.48)
+    sw17_182: -0.13 (-0.17)
+    sw17_186: +0.01 (-0.00)
+
+$ checks.py clall.txt
+stricter score throughout, minutes within 20 min of a shared click left out
+without any one date: +0.24 to +0.35, largest p 0.004
+only the two dates whose clocks do not come from shared clicks being found: +0.53, p 0.0005
+only the other seven: +0.22, p 0.0135
+3 clicks a minute instead of 10: +0.30, p 0.001
+30 clicks a minute instead of 10: +0.28, p 0.001
+45 minutes around shared clicks left out instead of 20: +0.35, p 0.001
+is it the dives, or only long spells of hunting and rest?
+  one record moved by: 0 min +0.29, 5 min +0.29, 10 min +0.25, 15 min +0.22, 20 min +0.21, 30 min +0.12, 45 min +0.05, 60 min +0.20, 90 min -0.00, 120 min +0.06
+  against moves of only 15 to 90 min, which keep long spells: +0.29, chance +0.13, p 0.0035
+  minutes with hunting: 46% to 71% by date
+
+$ recount.py clall.txt
+near  all minutes              +0.386, shuffles as high 0 of 300
+near  away from shared clicks  +0.302, shuffles as high 1 of 300
+far   all minutes              -0.062, shuffles as high 258 of 300
+far   away from shared clicks  -0.085, shuffles as high 270 of 300
+
+$ pairs.py clall.txt
+  sw15_078a/b  clicks on both lists     0, all minutes -0.37, away from them -0.37
+  sw15_078b/c  clicks on both lists     6, all minutes -0.36, away from them -0.37
+  sw02_254a/b  clicks on both lists    20, all minutes +0.45, away from them +0.45
+  sw15_078a/c  clicks on both lists    25, all minutes +0.47, away from them   too few minutes
+  sw21_215a/b  clicks on both lists    29, all minutes +0.27, away from them +0.34
+  sw02_254b/c  clicks on both lists    41, all minutes +0.74, away from them +0.73
+  sw15_078c/d  clicks on both lists    42, all minutes +0.25, away from them +0.15
+  sw02_254a/c  clicks on both lists    85, all minutes +0.63, away from them +0.59
+  sw18_140a/b  clicks on both lists   393, all minutes +0.29, away from them -0.01
+  sw15_090a/b  clicks on both lists   493, all minutes +0.79, away from them +0.72
+  sw14_119a/b  clicks on both lists   519, all minutes +0.14, away from them +0.10
+  sw15_061b/c  clicks on both lists   537, all minutes +0.64, away from them +0.51
+  sw15_091a/b  clicks on both lists   602, all minutes +0.34, away from them +0.09
+  sw19_241a/b  clicks on both lists  3036, all minutes +0.41, away from them +0.48
+
+$ review.py clall.txt
+clicks on both lists, lone clicks only, against 100 clocks wrong by 1 to 10 min
+  sw14_119a/b    519, wrong clocks  31.4, as many in   0 of 100
+  sw15_061b/c    536, wrong clocks  13.3, as many in   0 of 100
+  sw15_078a/b      0, wrong clocks   3.5, as many in 100 of 100
+  sw15_078a/c     25, wrong clocks  14.0, as many in  14 of 100
+  sw15_078b/c      6, wrong clocks   2.9, as many in  17 of 100
+  sw15_078c/d     42, wrong clocks   6.6, as many in   0 of 100
+  sw15_090a/b    493, wrong clocks   8.4, as many in   0 of 100
+  sw15_091a/b    597, wrong clocks   6.4, as many in   0 of 100
+  sw18_140a/b    202, wrong clocks  10.9, as many in   0 of 100
+  sw21_215a/b     29, wrong clocks   0.3, as many in   0 of 100
+  sw02_254a/b     20, wrong clocks  28.0, as many in  80 of 100
+  sw02_254a/c     85, wrong clocks  76.1, as many in  32 of 100
+  sw02_254b/c     41, wrong clocks  53.8, as many in  78 of 100
+  sw19_241a/b   2319, wrong clocks   4.9, as many in   0 of 100
+  sw17_182a/b      0, wrong clocks   0.3, as many in 100 of 100
+  sw17_186a/b      0, wrong clocks   1.0, as many in 100 of 100
+each pair on its own, all minutes
+  sw14_119a/b +0.14, p 0.26
+  sw15_061b/c +0.64, p 0.00
+  sw15_078a/b -0.37, p 0.97
+  sw15_078a/c +0.47, p 0.09
+  sw15_078b/c -0.36, p 0.91
+  sw15_078c/d +0.25, p 0.26
+  sw15_090a/b +0.79, p 0.00
+  sw15_091a/b +0.34, p 0.07
+  sw18_140a/b +0.29, p 0.11
+  sw21_215a/b +0.27, p 0.13
+  sw02_254a/b +0.45, p 0.01
+  sw02_254a/c +0.63, p 0.00
+  sw02_254b/c +0.74, p 0.01
+  sw19_241a/b +0.41, p 0.00
+without sw19_241, the pair exposed to sonar
+  all minutes              +0.384, chance -0.001, p 0.0005
+  away from shared clicks  +0.267, chance -0.002, p 0.0015
+  of its 172 minutes away from shared clicks 127 precede the first sonar run; 241a hunts in 0 of them

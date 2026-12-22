@@ -1,0 +1,27 @@
+TOGETHER        at the clock used | 60 wrong clocks: median, highest
+sw02_254a/b     20 |   20    48  
+sw02_254a/c     85 |   55   132  
+sw02_254b/c     41 |   34    79  
+pm10_222a/b      0 |   11    45  
+pm10_228a/b     36 |   30    75  
+sw14_119a/b    519 |   28    73  above every wrong clock
+sw15_061b/c    537 |   10    28  above every wrong clock
+sw15_078a/c     30 |   20    52  
+sw15_078a/d     10 |   10    31  
+sw15_078c/d     42 |   10    36  above every wrong clock
+sw15_090a/b    493 |    5    15  above every wrong clock
+sw15_091a/b    602 |    2    21  above every wrong clock
+sw18_140a/b    393 |  151   416  
+sw21_215a/b     29 |    0    39  
+sw19_241a/b   3036 |  313   590  above every wrong clock
+APART        at the clock used | 60 wrong clocks: median, highest
+sw17_182a/b    474 |  202  1217  
+sw17_186a/b      0 |    5    72  
+sw19_254a/b     16 |  146   326  
+sw19_254a/c    346 |  368   807  
+sw19_255b/c    399 |  859  2043  
+sw15_078a/b      0 |    5    16  
+sw15_078b/c      6 |    0    21  
+sw14_106a/b      5 |    0    20  
+sw14_114a/b     20 |   15    52  
+sw15_100a/b      0 |    5    30  

@@ -1,0 +1,84 @@
+== neighbours
+one hunt earlier           cases 122  latest alone +0.270  this one alone +0.100  latest minus this +0.169 (+0.02 to +0.39)  together: latest +0.289, this -0.035
+next hunt, not yet begun   cases  90  latest alone -0.009  this one alone +0.471  latest minus this -0.480 (-0.80 to -0.08)  together: latest -0.194, this +0.528
+  left 0-15 min later      cases  47  latest alone -0.168  this one alone +0.437  latest minus this -0.606 (-1.14 to -0.12)  together: latest -0.442, this +0.584
+  left over 15 min later   cases  50  latest alone +0.193  this one alone +0.357  latest minus this -0.164 (-0.68 to +0.24)  together: latest +0.074, this +0.337
+the 90 cases with a next hunt: rotated mean -0.008, latest p1 0.4926, next p1 0.0002 (against the same rotations)
+  without 2002-09-11: latest -0.108, next +0.496
+  without 2010-08-10: latest -0.118, next +0.468
+  without 2010-08-16: latest -0.038, next +0.437
+  without 2014-04-29: latest +0.033, next +0.479
+  without 2015-03-02: latest +0.189, next +0.466
+  without 2015-03-19: latest -0.046, next +0.473
+  without 2015-03-31: latest -0.005, next +0.446
+  without 2015-04-01: latest -0.017, next +0.441
+  without 2018-05-20: latest +0.029, next +0.515
+  without 2021-08-03: latest +0.016, next +0.493
+cases with all three 78: earlier -0.074, latest -0.033, next +0.473
+
+== cases
+dropping, one after another, the case whose removal lowers the slope most
+  dropped 0: slope +0.274  p1 0.0016
+    next to go: a hunt of sw15_061b
+  dropped 1: slope +0.218  p1 0.0042
+    next to go: a hunt of sw02_254a
+  dropped 2: slope +0.175  p1 0.0082
+    next to go: a hunt of sw15_061b
+  dropped 3: slope +0.139  p1 0.0186
+    next to go: a hunt of sw21_215a
+  dropped 4: slope +0.098  p1 0.0638
+    next to go: a hunt of sw15_061c
+  dropped 5: slope +0.060  p1 0.1068
+    next to go: a hunt of sw21_215b
+  dropped 6: slope +0.018  p1 0.2666
+    next to go: a hunt of sw15_061c
+  dropped 7: slope -0.026  p1 0.5104
+    next to go: a hunt of sw18_140b
+  dropped 8: slope -0.072  p1 0.7202
+    next to go: a hunt of sw15_061b
+ranks instead of metres: slope +0.215, rotated mean +0.117, p1 0.0530
+hunts within 100 m of the listener's own recent mean: n 108, slope +0.003, rotated +0.014, p1 0.5822
+hunts within 150 m of the listener's own recent mean: n 125, slope +0.174, rotated +0.043, p1 0.0066
+hunts within 200 m of the listener's own recent mean: n 132, slope +0.144, rotated +0.049, p1 0.0538
+
+== trend
+date         listener m/h  companion m/h   (straight lines through the hunts of all tags, own means removed)
+2002-09-11      +43.9        +18.7
+2010-08-10      -19.6        -25.3
+2010-08-16      -16.9        -22.1
+2014-04-29      -23.4         +5.9
+2015-03-02      -16.7        -14.6
+2015-03-19      -24.9         -8.6
+2015-03-31      -26.7         -9.2
+2015-04-01      -44.7        -23.5
+2018-05-20      +22.9         +9.8
+2021-08-03      -15.8        -15.8
+no trend                   slope +0.274  rotated mean +0.092  above it +0.182  p1 0.0016
+one trend for all dates    slope +0.241  rotated mean +0.119  above it +0.122  p1 0.0280
+a trend for each date      slope +0.204  rotated mean +0.146  above it +0.059  p1 0.1614
+  with a trend for each date, a planted pull of 0 is found in 7% of trials
+  with a trend for each date, a planted pull of 0.2 is found in 72% of trials
+  with a trend for each date, a planted pull of 0.3 is found in 95% of trials
+
+== planted
+shared drift with SD  0 m per hour, nobody listens: mean slope +0.222, p <= .05 in 3%
+shared drift with SD 10 m per hour, nobody listens: mean slope +0.302, p <= .05 in 23%
+shared drift with SD 20 m per hour, nobody listens: mean slope +0.426, p <= .05 in 67%
+shared drift with SD 30 m per hour, nobody listens: mean slope +0.517, p <= .05 in 89%
+
+== rest
+a later hunt of the companion                         cases  90, dates 10  latest -0.009  rotated -0.008  p1 0.4926
+a later hunt of the companion, a trend for each date  cases  90, dates 10  latest +0.064  rotated +0.066  p1 0.5136
+no later hunt                                         cases  47, dates 10  latest +0.542  rotated +0.203  p1 0.0026
+no later hunt, a trend for each date                  cases  47, dates 10  latest +0.475  rotated +0.281  p1 0.0678
+  no later hunt, without 2002-09-11: latest +0.558
+  no later hunt, without 2010-08-10: latest +0.524
+  no later hunt, without 2010-08-16: latest +0.566
+  no later hunt, without 2014-04-29: latest +0.530
+  no later hunt, without 2015-03-02: latest +0.431
+  no later hunt, without 2015-03-19: latest +0.483
+  no later hunt, without 2015-03-31: latest +0.553
+  no later hunt, without 2015-04-01: latest +0.537
+  no later hunt, without 2018-05-20: latest +0.489
+  no later hunt, without 2021-08-03: latest +0.880
+the two groups differ by +0.551. Random splits into 47 and 90 differ as much in 6.4%

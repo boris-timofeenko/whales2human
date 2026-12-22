@@ -1,0 +1,52 @@
+EACH PAIR COUNTS THE SAME
+Together                     15 pairs  +0.50  p 0.0002
+Apart                         7 pairs  +0.18  p 0.1460
+Apart, 5 to 65 km             4 pairs  +0.03  p 0.4184
+Apart, few shared sounds      3 pairs  +0.39  p 0.1118
+
+PAIRS APART, matched hunts of the thinner side and agreement
+2017-07-05 sw17_186a/b  10  +0.14
+2019-09-12 sw19_254a/b  7  +0.30
+2019-09-12 sw19_254a/c  7  -0.35
+2019-09-12 sw19_255b/c  9  +0.02
+2015-03-19 sw15_078a/b  3  -0.04
+2015-03-19 sw15_078b/c  3  +0.35
+2014-04-24 sw14_114a/b  6  +0.87
+
+STRANGERS FROM DIFFERENT DATES, records laid over each other from tag-on
+warm water, weighted 307 pairs  +0.146  p 0.0015
+warm water, even     307 pairs  +0.085  p 0.0050
+off Norway, weighted  24 pairs  -0.084  p 0.8570
+off Norway, even      24 pairs  -0.095  p 0.8865
+
+A STRAIGHT TREND OF THE DAY TAKEN OUT OF EACH WHALE
+Together                     +0.23  p 0.1030
+Apart                        -0.45  p 0.9925
+
+THE COURSE OF THE DAY THAT STRANGERS SHARE, warm water
+   0 to  1 h after tag-on:  +64 m against the whale's own mean, 13 whales
+   1 to  2 h after tag-on:  +49 m against the whale's own mean, 17 whales
+   2 to  3 h after tag-on:  +40 m against the whale's own mean, 23 whales
+   3 to  4 h after tag-on:  +33 m against the whale's own mean, 20 whales
+   4 to  6 h after tag-on:  -12 m against the whale's own mean, 26 whales
+   6 to  8 h after tag-on:   -6 m against the whale's own mean, 24 whales
+   8 to 12 h after tag-on:  -58 m against the whale's own mean, 20 whales
+  12 to 30 h after tag-on:  -64 m against the whale's own mean, 4 whales
+Together in warm water                     14 pairs  +0.55  p 0.0001   (each pair the same +0.52)
+the same without the course of strangers   14 pairs  +0.56  p 0.0001   (each pair the same +0.54)
+
+THE SAME COURSE, one slope per date (mean over its whales, at least 4 hunts each)
+warm water: -13.0 m per hour (95% -21.4 to -3.5), shallower on 11 of 13 dates, sign-flip p 0.0233, median -18.3
+off Norway: +1.2 m per hour (95% -10.4 to +13.3), shallower on 3 of 5 dates, sign-flip p 1.0000, median -2.6
+
+WHAT CARRIES THE SCORE
+241a/b has 73% of the weight of Together
+241a/b alone                        1 pairs  +0.29  p 0.1242   each pair the same +0.29  p 0.1319
+the other 14 pairs                 14 pairs  +0.55  p 0.0001   each pair the same +0.52  p 0.0002
+8 pairs that clearly share clicks   8 pairs  +0.32  p 0.0591   each pair the same +0.50  p 0.0009
+6 pairs above every wrong clock     6 pairs  +0.33  p 0.0660   each pair the same +0.61  p 0.0004
+7 pairs that do not                 7 pairs  +0.58  p 0.0022   each pair the same +0.50  p 0.0089
+apart, 2014-04-24  1 pairs  +0.87   4% of the weight
+apart, 2015-03-19  2 pairs  +0.05   0% of the weight
+apart, 2017-07-05  1 pairs  +0.14  40% of the weight
+apart, 2019-09-12  3 pairs  +0.02  56% of the weight

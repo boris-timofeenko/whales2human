@@ -74,7 +74,7 @@ Held-out cases where adding the cue changed the loss most, at most one per date.
 
 ## Transfer to three new dates
 
-**No lead remains on the new dates.** Without knowing when the marks began, the rule gains +0.00282. With that in the baseline, only +0.00038 is left (0.24% of baseline error), on one of three dates. The residual permutation still gives a small p (0.0070) for that trace, but it all comes from 12 April 2016 and the development gain it was built on is now negative. It supports nothing.
+**Descriptive only. The p-values, the verdicts and the power of this transfer are withdrawn.** Without knowing when the marks began, the rule gains +0.00282. With that in the baseline, only +0.00038 is left (0.24% of baseline error), on one of three dates. [#1300](https://github.com/DenisSergeevitch/whales2human/pull/1300) shows that 143 of the 281 windows contain another scored start, and that every simulated baseline draw contradicts some of the starts it keeps. Both nulls and the planned power draw every case independently, which breaks that link. A valid null would have to generate whole sequences of starts and rebuild the windows. The printed lines are kept below as a record of what was run.
 
 ### Corrected replay, 2026-12-22
 

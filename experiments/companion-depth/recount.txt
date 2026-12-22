@@ -1,0 +1,5 @@
+cases 137, links 180, slope +0.2736
+held-out mean error: own history 67.38 m, with the companion 65.78 m
+rotated mean +0.0926, p1 0.0046 from 4999 draws
+towards the companion: 73
+cases with a next hunt 90: slope of the latest -0.0087, of the next +0.4707

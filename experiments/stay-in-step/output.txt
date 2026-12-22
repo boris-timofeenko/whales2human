@@ -1,0 +1,42 @@
+$ stay_in_step.py clall.txt --plan
+  sw14_119: 1 pairs, 7 hunts a record, 1.0 rests
+  sw15_061: 1 pairs, 6 hunts a record, 1.0 rests
+  sw15_078: 4 pairs, 7 hunts a record, 0.1 rests
+  sw15_090: 1 pairs, 7 hunts a record, 3.5 rests
+  sw15_091: 1 pairs, 8 hunts a record, 1.5 rests
+  sw18_140: 1 pairs, 9 hunts a record, 0.5 rests
+  sw21_215: 1 pairs, 9 hunts a record, 2.0 rests
+  sw02_254: 3 pairs, 5 hunts a record, 1.0 rests
+  sw19_241: 1 pairs, 27 hunts a record, 1.5 rests
+  each pause removes 0% of the lag: first start kept 100%, starts after rests kept too 0%
+  each pause removes 25% of the lag: first start kept 100%, starts after rests kept too 35%
+  each pause removes 50% of the lag: first start kept 100%, starts after rests kept too 55%
+  each pause removes 100% of the lag: first start kept 100%, starts after rests kept too 98%
+
+$ stay_in_step.py clall.txt
+  first start kept             +0.291, own cycles in another order +0.085, p 0.0004
+  starts after rests kept too  +0.291, own cycles in another order +0.311, p 0.7648
+  -> in step only through shared starts
+
+$ checks.py clall.txt
+starts after rests kept, p for the correlation against the whales' own cycles in another order
+  a rest is a pause over 15 min: +0.29 vs +0.31, p 0.920
+  a rest is a pause over 20 min: +0.29 vs +0.32, p 0.890
+  a rest is a pause over 40 min: +0.29 vs +0.28, p 0.429
+  a rest is a pause over 60 min: +0.29 vs +0.29, p 0.503
+  without one date: p 14_119 0.782, 15_061 0.780, 15_078 0.752, 15_090 0.650, 15_091 0.778, 18_140 0.838, 21_215 0.830, 02_254 0.762, 19_241 0.544
+  all minutes, also beside shared clicks: +0.39 vs +0.34, p 0.052
+  without the first two common hours: +0.38 vs +0.43, p 0.901
+
+$ recount.py clall.txt
+first start kept             +0.302, other orders +0.090, as high in 2 of 500
+starts after rests kept too  +0.302, other orders +0.318, as high in 353 of 500
+
+$ review.py clall.txt
+both whales end a rest over 25 min within 5 min of each other: 6 times, sw15_090 3, sw21_215 1, sw02_254 1, sw19_241 1
+  all dates                              first start kept         +0.291, own cycles in another order +0.084, p 0.0005, 9 dates
+  all dates                              starts after rests kept  +0.291, own cycles in another order +0.311, p 0.7650, 9 dates
+  without sw19_241, exposed to sonar     first start kept         +0.267, own cycles in another order +0.094, p 0.0045, 8 dates
+  without sw19_241, exposed to sonar     starts after rests kept  +0.267, own cycles in another order +0.269, p 0.5155, 8 dates
+  without the dates with a common rest   first start kept         +0.098, own cycles in another order +0.053, p 0.2950, 5 dates
+  without the dates with a common rest   starts after rests kept  +0.098, own cycles in another order +0.090, p 0.4170, 5 dates

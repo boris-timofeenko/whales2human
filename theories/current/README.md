@@ -6,8 +6,12 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 
 | Track | What a new contributor could bring |
 | --- | --- |
+| [T-1388 · The last gap of a call](last-gap.md) | Slow endings are loosely tied to the opening in two seas. Separately, in Dominica calls without a slow ending the last gap stays alike within one caller for seconds. Find slow endings with known callers. |
 | [T-1374 · An inner clock in calls](inner-clock.md) | No clock. Long even calls hold one speed, and a slow last gap in the Pacific is only weakly tied to the opening. Test what sets that last gap. |
+| [T-1401 · A shared hunting depth](shared-layer.md) | Pairs tagged on one day in warm water, several kilometres apart. Pairs taken as companions agree (+.36, p .015), apart it is not shown (+.10, p .30), and 7 pairs apart are too few to tell. For two companion pairs nothing shows they were near. |
 | [T-1339 · Call length and depth](pressure-tempo.md) | No common effect: +.025 per tenfold pressure, 95% −.079 to +.130. Test `1+1+3` below 5 m on new tags. |
+| [T-1376 · Does the last dive count more?](dive-memory.md) | On 43 single-tag dates neighbouring dives are alike in depth and in the silence before them, not clearly in length. Do not shuffle a whale's dives freely in companion tests. |
+| [T-1351 · Hunting together](hunt-together.md) | Whales tagged side by side hunt in the same minutes, +.39 against .00 by chance, though two of 14 pairs do not. Two far pairs do not. Find moments when only one whale could have known that the other was leaving. |
 | [T02 · Both roles' pauses](role-clocks.md) | The gain fell from .002462 on 521 starts to .000075 after refitting on 344 with earlier controls. Test on localized pairs with a decision before the next start. |
 | [T03 · W01 from both ends](w01-both-ends.md) | Blind annotators to time direction on new recordings and test which way the gain follows. |
 | [T-1136 · Calf ascent](calf-path.md) | Check whether a fourth click arrives before new slowing using continuous synchronized tags and independent source positions. |
@@ -19,6 +23,10 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-528 Rapid repeats](doublets.md) | New paired deployments with enough prior clusters on each date. |
 | [T-667 · Long pauses and speaker credits](long-gap-support.md) | Localize both callers around a 4–8 s gap. None of the ten cases from [#551](https://github.com/DenisSergeevitch/whales2human/pull/551) has reciprocal wearer credits on two tags. |
 | [T-912 · Arrival before a bank](arrival-bank.md) | Independently localize the caller and record direct arrivals during stable posture on three dates. |
+| [T01 · Click boundaries](turns-boundaries.md) | Verify the change of pace after click five on continuous audio. The spacing rule joins it to the next fourteen. |
+| [T01 · Long marks and three fives](turns-long.md) | Verify boundaries and compare new paired shallow histories. The exact transition has one paired descent. |
+| [T01 · Rhythm before descent](turns-rhythm.md) | Compare relative pause timing on independent shallow pairs. Repetition occurred without descent. |
+| [T01 · Eight windows](turns-onset.md) | Test one versus more switches before independent departures. Two qualifying windows shared one descent. |
 | [T01 · Dive intentions](dive-intention.md) | New recordings before either whale turns. Our [two-tag check](paired-descent.md) found only one eligible fast opening. See [recipient contrast](recipient-contrast.md). One stretch supplied 16 of 20 forecasts for 199c. See [pursuit gap](pursuit-gap.md). The benefit of click rate after a pause differed between dates. The [one-minute test](one-minute-departure.md) also needs new encounters. Continuous audio would let us [check for missed calls](annotation-coverage.md). |
 | [T-1003 · When can the long-stay test pass?](stay-resolution.md) | Exploratory. Check both cue types within movement cells and justify exchange units before new scoring. |
 | [T01 · Prior depth and a long stay](calf-stay.md) | Match recipient depth, motion and recorded arrivals. The two speed errors occurred at 589 and 890 m. |
@@ -302,11 +310,14 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 | [T-506 · Opening pace after a return](rhythm-return.md) | Seek independently attributed returns and audio coverage. Only three control pairs qualified. A single interval reversed the forecast comparison on six shared histories. [Workbook match, unresolved waveform](rhythm-return.md#where-is-the-disputed-mark). |
 | [T-1118 · Two common types in one recording file](coda-1118.md) | Repeat in independent continuous recordings split into equal durations before assigning types or dialects. |
 | [T-672 · Double interval midpoints](midpoint.md) | Obtain at least 20 doubles on six paired dates with synchronized recordings and blind independent click assignments. |
+| [T-1389 · Which role gives the longer coda next?](coda-1389.md) | Check independent roles on new dates with enough changes in call size. |
 | [T-691 · Timing error in Pacific ending controls](pivot-stress.md) | One interior 1 ms shift per matched date leaves 11.29 points. Estimate joint timing and segmentation errors from independent annotations. |
 | [T-1106 · Weak stereo neighbours](coda-1106.md) | Use new recordings with timed two-channel injections at known levels and establish sensitivity before revisiting any field candidate. |
 | [T-704 · Motion coverage and rate](sensor-loss.md) | Available units ranked higher in 26 of 30 pairs. Upper tail 11/286. Check selection on independent instruments and dates. |
 | [T-1008 · Hidden time](hidden-time.md) | Three of five timing candidates beat all controls in mean error on all nine transfers. None clears every lower bound. Test natural omissions. |
+| [T-1381 · A pressure cut or a calibration step?](coda-1381.md) | Test blind fault labels with independent timing and intact controls from one jump detector. |
 | [T-531 · Flat pressure before a dive](last-ascent.md) | Independent attachment or release times for shallow recipients. Flat pressure preceded 26 of 89 crossings at the first eligible minute. The 061c magnetic signal turns 14.85 times. Both complete warning losses survive the clock correction. Attachment remains unknown. |
+| [T-1380 · An overdue detection during a turn](coda-1380.md) | Test new synchronized pairs with verified coverage and both event orders on each date. |
 | [T-699 · Next buzz roll speed](buzz-roll.md) | Compare roll extraction on synchronized calibration recordings before testing the same forecast on new tags. |
 | [T-1261 · Which gaps vary together on later dates?](coda-1261.md) | Freeze types and obtain independent marks on new dates, testing five or more clicks under both form and call weighting. |
 | [T-705 · Return and reversal](onset-race.md) | Inconclusive, exploratory. Brier rose from .028675 to .029107. Of 46 exposed returns, 45 came from 061b. Only two dates had both exposures. Seek independent pairs with both exposures on six dates. |

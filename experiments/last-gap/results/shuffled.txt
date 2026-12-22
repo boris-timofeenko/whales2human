@@ -1,0 +1,2 @@
+Pacific: L4 passes in 0.045 of shuffled sets, date share averages +0.0011, dates 30 groups 56 calls 1210
+Mediterranean: L4 passes in 0.035 of shuffled sets, date share averages +0.0029, dates 60 groups 109 calls 2341

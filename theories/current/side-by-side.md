@@ -68,6 +68,7 @@ So we count it as a lead, not a finding.
 - **It does not show that they ignore each other.** They may respond in other ways, by turning or diving.
 - **Distances between the whales are unknown,** so a stronger effect of the nearest neighbour may be diluted. With only the whale closest in direction, the beat gives p = 0.06.
 - **Three encounters, one season, one archive.**
+- **It cannot show when a whale stops hunting.** A direction alone does not tell a whale that fell silent from one that was lost ([T-1398](../failed/stop-or-turn-back.md)).
 
 ## Next test
 

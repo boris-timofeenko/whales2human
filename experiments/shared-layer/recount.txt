@@ -1,0 +1,2 @@
+Together  15 pairs 122 links  +0.3620  p 0.0136
+Apart      7 pairs  55 links  +0.0992  p 0.3324

@@ -1,0 +1,15 @@
+L2 marking error, ms: last gap 9.9 (middle 95% 5.1), earlier gaps 10.8 (3.9), calls 501
+L1 Mediterranean, 4 clicks: opening gaps 0.598, last gap with them 0.276, calls 2294,  difference +0.322 (+0.212 to +0.433)  p 0.0000  dates 60
+L3 L4 Mediterranean, all, Ending: dates 37% of variance; inside dates SD 11.1%, marking 2 to 8% of that; near -0.034 far -0.102 excess +0.068 (-0.025 to +0.161)  p 0.1522  dates 57
+L3 L4 Mediterranean, all, Opening: dates 34% of variance; inside dates SD 14.0%, marking 2 to 13% of that; near +0.259 far -0.195 excess +0.454 (+0.344 to +0.563)  p 0.0000  dates 57
+L3 L4 Mediterranean, without ('BAL', 'slow', 43, 4), Ending: dates 38% of variance; inside dates SD 13.0%, marking 2 to 6% of that; near -0.033 far -0.120 excess +0.087 (-0.028 to +0.202)  p 0.1297  dates 52
+L3 L4 Mediterranean, without ('BAL', 'slow', 43, 4), Opening: dates 21% of variance; inside dates SD 10.3%, marking 3 to 24% of that; near +0.207 far -0.222 excess +0.429 (+0.311 to +0.546)  p 0.0000  dates 52
+L1 Pacific, 4 clicks: opening gaps 0.562, last gap with them 0.272, calls 307,  difference +0.290 (+0.087 to +0.493)  p 0.0040  dates 17
+L1 Pacific, 5 to 10 clicks: opening gaps 0.491, last gap with them 0.294, calls 903,  difference +0.197 (+0.109 to +0.285)  p 0.0001  dates 19
+L3 L4 Pacific, all, Ending: dates 5% of variance; inside dates SD 6.6%, marking 3 to 12% of that; near +0.109 far -0.093 excess +0.202 (+0.067 to +0.336)  p 0.0021  dates 28
+L3 L4 Pacific, all, Opening: dates 11% of variance; inside dates SD 8.0%, marking 2 to 13% of that; near +0.210 far -0.107 excess +0.317 (+0.208 to +0.426)  p 0.0000  dates 28
+L3 L4 Pacific, without ('GAL', 'PO', 515.0, 5), Ending: dates 6% of variance; inside dates SD 7.8%, marking 3 to 9% of that; near +0.070 far -0.085 excess +0.156 (+0.032 to +0.279)  p 0.0073  dates 26
+L3 L4 Pacific, without ('GAL', 'PO', 515.0, 5), Opening: dates 13% of variance; inside dates SD 8.8%, marking 2 to 12% of that; near +0.174 far -0.115 excess +0.289 (+0.167 to +0.410)  p 0.0001  dates 26
+disputed rows left out 102
+L5 Dominica  same caller +0.314  other caller -0.090  pairs 878 and 1335
+    same +0.314 (+0.182 to +0.447)  p 0.0002  dates 14 ; other -0.090 (-0.326 to +0.146)  p 0.4288  dates 14 ; difference +0.405 (+0.122 to +0.688)  p 0.0080  dates 14

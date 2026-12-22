@@ -1,0 +1,29 @@
+THE SCORE
+Together                                       15 pairs 11 dates 122 links  +0.36 (chance +0.00) p 0.0153
+Apart                                           7 pairs  4 dates  55 links  +0.10 (chance -0.00) p 0.3036
+95% by date: together +0.29 to +0.77, apart +0.02 to +0.80, difference -0.43 to +0.67
+By the plan: UNDECIDED
+
+CHECKS
+Apart, 5 to 65 km                               4 pairs  2 dates  38 links  +0.07 (chance +0.00) p 0.3642
+Apart, few shared sounds                        3 pairs  2 dates  17 links  +0.80 (chance +0.01) p 0.0180
+Apart, 2017 only before active sonar            7 pairs  4 dates  52 links  +0.09 (chance +0.00) p 0.3248
+Together, overlap 1 min                        15 pairs 11 dates 132 links  +0.42 (chance +0.00) p 0.0022
+Apart, overlap 1 min                            8 pairs  5 dates  64 links  +0.15 (chance +0.00) p 0.2397
+Together, overlap 10 min                       15 pairs 11 dates 112 links  +0.43 (chance -0.00) p 0.0031
+Apart, overlap 10 min                           7 pairs  4 dates  43 links  +0.09 (chance -0.00) p 0.3291
+Together without 2002-09-11                    12 pairs 10 dates 112 links  +0.35 (chance -0.00) p 0.0200
+Together without 2010-08-10                    14 pairs 10 dates 114 links  +0.36 (chance +0.00) p 0.0205
+Together without 2010-08-16                    14 pairs 10 dates 107 links  +0.33 (chance -0.00) p 0.0400
+Together without 2014-04-29                    14 pairs 10 dates 115 links  +0.36 (chance +0.00) p 0.0185
+Together without 2015-03-02                    14 pairs 10 dates 117 links  +0.36 (chance +0.01) p 0.0220
+Together without 2015-03-19                    12 pairs 10 dates  99 links  +0.38 (chance +0.00) p 0.0155
+Together without 2015-03-31                    14 pairs 10 dates 116 links  +0.36 (chance -0.00) p 0.0200
+Together without 2015-04-01                    14 pairs 10 dates 115 links  +0.34 (chance -0.00) p 0.0235
+Together without 2018-05-20                    14 pairs 10 dates 114 links  +0.36 (chance +0.00) p 0.0165
+Together without 2019-08-29                    14 pairs 10 dates  97 links  +0.55 (chance -0.00) p 0.0005
+Together without 2021-08-03                    14 pairs 10 dates 114 links  +0.37 (chance +0.00) p 0.0105
+Apart without 2014-04-24                        6 pairs  3 dates  47 links  +0.07 (chance -0.00) p 0.3585
+Apart without 2015-03-19                        5 pairs  3 dates  46 links  +0.10 (chance +0.01) p 0.3385
+Apart without 2017-07-05                        6 pairs  3 dates  44 links  +0.07 (chance +0.00) p 0.3545
+Apart without 2019-09-12                        4 pairs  3 dates  28 links  +0.20 (chance +0.01) p 0.2950

@@ -30,6 +30,8 @@ Dives begun 3 to 15 minutes after a companion's. Ends of the listener's dive aga
 
 p is one-sided, from 9,999 shuffles of each listener's own dive lengths over its true dive starts.
 
+The 24 later starts are 24 pairs of listener and companion from 23 distinct dives, because one dive in 2002 has two companions ([review](https://github.com/DenisSergeevitch/whales2human/pull/1328)). No dive end is counted twice in the 13.
+
 **The reused row is not a confirmation.** The 3 to 15 minute band was picked on those dates because it looked strong.
 It adds one thing: the early quitting T-1229 saw really does sit after the stop and not before it.
 

@@ -456,6 +456,8 @@ def transfer(a, recs, freq):
         perm.append(np.mean([np.mean(2 * d[tags == t] * rp[tags == t] - d[tags == t] ** 2) for t in scored]))
     print(f"post hoc residual permutation: gain {obs:+.5f}, p = {(1 + sum(x >= obs for x in perm)) / 1001:.4f}; "
           f"relative gain {100 * mean / np.mean([b for b, _ in g.values()]):.2f}% of baseline error")
+    # Withdrawn after review: several cases can share one later start, and both nulls and the power draws ignore that.
+    print("both p-values, the verdict and the power are not calibrated: cases that share a later start are treated as independent")
 
 
 def collect(recs, tags, freq, counts):

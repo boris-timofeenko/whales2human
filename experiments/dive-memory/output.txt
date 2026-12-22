@@ -1,0 +1,57 @@
+$ dive_memory.py clall.txt --plan
+  43 tags on 43 dates, 421 dives; 15 tags off Norway
+  true likeness of neighbours 0.0: found in 2% of 200 made-up sets
+  true likeness of neighbours 0.2: found in 49% of 200 made-up sets
+  true likeness of neighbours 0.3: found in 88% of 200 made-up sets
+  true likeness of neighbours 0.4: found in 98% of 200 made-up sets
+  true likeness of neighbours 0.6: found in 100% of 200 made-up sets
+
+$ dive_memory.py clall.txt
+  43 tags on 43 dates, 421 dives; 15 tags off Norway
+  length  neighbours -0.078, own dives in random order -0.162, p 0.0524  -> not shown
+  pause   neighbours +0.056, own dives in random order -0.163, p 0.0002  -> the last dive counts more
+  depth   neighbours +0.136, own dives in random order -0.164, p 0.0002  -> the last dive counts more
+
+$ checks.py clall.txt
+length
+  line through the day taken out: -0.27 vs -0.32, p 0.1320
+  common trend through the day:   mean +0.01, two-sided p 0.8175, up in 21 of 43
+  off Norway: +0.04 vs -0.16, p 0.0105 | warm water: -0.14 vs -0.16, p 0.3860
+  two dives back: -0.01 vs -0.14, p 0.0260 | three: -0.10 vs -0.12, p 0.3980
+  tags with 8 dives or more: +0.05 vs -0.10, p 0.0075
+pause
+  line through the day taken out: -0.19 vs -0.32, p 0.0025
+  common trend through the day:   mean -0.08, two-sided p 0.1855, up in 19 of 43
+  off Norway: -0.05 vs -0.17, p 0.0910 | warm water: +0.11 vs -0.16, p 0.0005
+  two dives back: -0.07 vs -0.14, p 0.1335 | three: -0.14 vs -0.11, p 0.6210
+  tags with 8 dives or more: +0.21 vs -0.09, p 0.0005
+depth
+  line through the day taken out: -0.25 vs -0.33, p 0.0385
+  common trend through the day:   mean -0.07, two-sided p 0.2565, up in 18 of 43
+  off Norway: -0.11 vs -0.17, p 0.2565 | warm water: +0.27 vs -0.16, p 0.0005
+  two dives back: +0.01 vs -0.14, p 0.0075 | three: -0.04 vs -0.11, p 0.1430
+  tags with 8 dives or more: +0.30 vs -0.09, p 0.0005
+forecast of the next dive on dates left out, from the third dive of the tag on. Error is root mean square, each date weighs the same
+  length (min, 335 dives): other whales of the region 26.96, + own earlier mean 24.50, + last dive 25.58, + both 24.57. Last dive on top of the mean removes -1% of squared error (95% -1% to 0%)
+  pause (log minutes, 335 dives): other whales of the region 0.72, + own earlier mean 0.76, + last dive 0.70, + both 0.73. Last dive on top of the mean removes 9% of squared error (95% -4% to 19%)
+  depth (m, 335 dives): other whales of the region 224.42, + own earlier mean 160.66, + last dive 152.84, + both 156.25. Last dive on top of the mean removes 5% of squared error (95% -19% to 22%)
+every tag left out in turn, largest p:
+  length: 0.1025
+  pause: 0.0005
+  depth: 0.0005
+without Norway and without 2001 to 2003, when air guns were studied: 24 tags
+  length: -0.07 vs -0.15, p 0.1305
+  pause: +0.14 vs -0.15, p 0.0005
+  depth: +0.32 vs -0.15, p 0.0005
+
+$ strangers.py clall.txt
+4000 made-up studies of 10 pairs of strangers each. Share with p at most .05, one-sided; 5% is right
+  length  shuffled 5.6%, turned round 5.9%   (245 possible pairs of 31 tags)
+  pause   shuffled 6.6%, turned round 6.7%   (245 possible pairs of 31 tags)
+  depth   shuffled 8.1%, turned round 6.5%   (245 possible pairs of 31 tags)
+
+$ recount.py clall.txt
+43 tags, 421 dives
+length  -0.078, random order -0.165, as high in 100 of 2000
+pause   +0.056, random order -0.167, as high in 0 of 2000
+depth   +0.136, random order -0.162, as high in 0 of 2000

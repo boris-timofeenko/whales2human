@@ -1,0 +1,54 @@
+$ good_hunt.py clall.txt --plan
+  35 tags on 29 dates, 379 whole hunts; 21 tags off Norway
+  after its best hunt a whale covers 100% of the usual depth change: found in 8% of 200
+  after its best hunt a whale covers 75% of the usual depth change: found in 58% of 200
+  after its best hunt a whale covers 50% of the usual depth change: found in 98% of 200
+  after its best hunt a whale covers 25% of the usual depth change: found in 100% of 200
+  after its best hunt a whale covers 0% of the usual depth change: found in 100% of 200
+
+$ good_hunt.py clall.txt
+  35 tags on 29 dates, 379 whole hunts; 21 tags off Norway
+  buzz rate against nearness of the next hunt: -0.176 over 29 dates, p 0.9968  -> not shown
+
+$ checks.py clall.txt
+planned
+  next hunt                                      -0.176 over 29 dates, p 0.9960
+  hunt before                                    -0.081 over 29 dates, p 0.8875
+  next minus before                              -0.088, p 0.9035
+  off Norway                                     -0.200 over 18 dates, p 0.9940
+  warm water                                     -0.138 over 11 dates, p 0.8875
+  off Norway, hunt before                        -0.071 over 18 dates, p 0.7980
+  warm water, hunt before                        -0.099 over 11 dates, p 0.7850
+  without any one date: p 0.992 to 1.000
+after the score
+  false alarms with depths in random order: 4.8% of 1000
+  two hunts on                                   -0.024 over 28 dates, p 0.6220
+  buzz rate and being near the whale's usual depth: +0.031
+
+$ limits.py clall.txt .05 10, then .2 10, then .1 30
+  10 gaps under 0.05 s: 31 tags, -0.135 over 27 dates, p 0.9690
+  10 gaps under 0.2 s: 36 tags, -0.149 over 30 dates, p 0.9885
+  30 gaps under 0.1 s: 30 tags, -0.119 over 26 dates, p 0.9640
+
+$ opposite.py clall.txt
+  buzzes per hour, nearness of the next hunt                     -0.176, two-sided p 0.0062, below zero on 21 of 29 dates
+    with depth of the hunt taken out                             -0.171, two-sided p 0.0078, below zero on 20 of 28 dates
+    with depth and length of the hunt taken out                  -0.176, two-sided p 0.0056, below zero on 19 of 25 dates
+    number of buzzes instead of the rate                         -0.155, two-sided p 0.0174, below zero on 19 of 29 dates
+    nearness as a share of the usual distance                    -0.138, two-sided p 0.0340, below zero on 18 of 29 dates
+    plain change of depth, sign reversed                         -0.151, two-sided p 0.0194, below zero on 18 of 29 dates
+    plain change of depth, distance from the median taken out    -0.086, two-sided p 0.1864, below zero on 16 of 28 dates
+  buzzes per hour, going deeper next                             -0.070, two-sided p 0.2812, below zero on 15 of 28 dates
+  buzzes per hour, depth of the same hunt                        +0.155, two-sided p 0.0146, below zero on 10 of 29 dates
+  buzzes per hour, length of the same hunt                       +0.081, two-sided p 0.1986, below zero on 13 of 29 dates
+  buzzes per hour of the next hunt, nearness to it               -0.078, two-sided p 0.2578, below zero on 18 of 29 dates
+
+$ recount.py clall.txt
+35 tags, 379 whole hunts
+-0.169 over 29 dates, as high in 1487 of 1500, as low in 13
+
+$ review.py clall.txt
+  neighbours also cut short    depth of usual clicks  -0.176, one-sided p 0.9968, two-sided 0.006
+  neighbours also cut short    depth of all clicks    -0.114, one-sided p 0.9558, two-sided 0.088
+  neighbours whole hunts only  depth of usual clicks  -0.130, one-sided p 0.9702, two-sided 0.060
+  neighbours whole hunts only  depth of all clicks    -0.065, one-sided p 0.8180, two-sided 0.364
