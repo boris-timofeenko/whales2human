@@ -16,4 +16,4 @@ python3 -I experiments/weekend/repeat.py "$D/S28V.xlsx" --real
 python3 -I experiments/weekend/control.py "$D/S02.csv" "$D/S782M.csv" "$D/S01.csv" "$D/S28V.xlsx"
 ```
 
-Expect −4.7% with p 0.0190 off Dominica, +1.2% with p 0.5910 in the repeat and a difference of +2.5 points from the Pacific. Each takes a few seconds.
+Expect −4.7% with p 0.0190 off Dominica, +1.2% with p 0.5967 in the repeat and a difference of +2.5 points from the Pacific. Each takes a few seconds.
