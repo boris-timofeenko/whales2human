@@ -1,0 +1,5 @@
+rests on accepted tags 22, with room for false wakings 19; change at false wakings -0.8%, spread 4.5%
+beat 0% faster in the last 70 s: found 0.04
+beat 3% faster in the last 70 s: found 0.84
+beat 5% faster in the last 70 s: found 0.99
+beat 8% faster in the last 70 s: found 0.96
