@@ -1,0 +1,5 @@
+0% of the bursts go by the sun: vote passes in 6% of 200 sets
+10% of the bursts go by the sun: vote passes in 14% of 200 sets
+20% of the bursts go by the sun: vote passes in 42% of 200 sets
+30% of the bursts go by the sun: vote passes in 73% of 200 sets
+40% of the bursts go by the sun: vote passes in 92% of 200 sets
