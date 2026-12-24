@@ -1,6 +1,6 @@
 # Sixth plan: the hole belongs to the upper slope
 
-25 December 2026, 00:27 Moscow time, @boris-timofeenko. The listening of [plan-3.md](plan-3.md) had been running for nine minutes and its output was not opened (only the number of its lines was looked at). The table of T-2666 was seen.
+25 December 2026, 00:24 Moscow time, @boris-timofeenko. The listening of [plan-3.md](plan-3.md) had been running for six minutes and its output was not opened (only the number of its lines was looked at). The table of T-2666 was seen.
 
 **What happened.** The vote of [plan-4.md](plan-4.md) failed: -2% (-15 to +12) at S1, S3, S7 and S9 together. "The whales of the Gulf fall quiet at first light" is wrong as a general sentence. Sorted by the depth of the bottom, which nobody had foreseen, the same table shows ([output](results/slope.txt)):
 
