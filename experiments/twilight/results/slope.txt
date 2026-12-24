@@ -1,0 +1,12 @@
+SUNRISE
+  440 m (S7)                           +24% (-32 to +99) | false hours: mean +9%, error 36% | 0.032 0.034 0.022, 384 files
+  685 to 712 m (S6, S3 to May 2019)    -40% (-53 to -27) | false hours: mean +0%, error 6% | 0.160 0.083 0.117, 719 files
+  of these S3 alone                    -60% (-89 to -29) | false hours: mean +3%, error 16% | 0.102 0.042 0.108, 167 files
+  1,067 m (S9 to May 2019)             -23% (-52 to +9) | false hours: mean +5%, error 12% | 0.172 0.155 0.231, 142 files
+  1,375 m and deeper (S1, S3, S9)      +12% (-3 to +28) | false hours: mean +2%, error 7% | 0.097 0.114 0.108, 987 files
+SUNSET
+  440 m (S7)                           +9% (-43 to +83) | false hours: mean -2%, error 30% | 0.046 0.042 0.031, 359 files
+  685 to 712 m (S6, S3 to May 2019)    -10% (-23 to +6) | false hours: mean -0%, error 8% | 0.191 0.150 0.143, 628 files
+  of these S3 alone                    -29% (-55 to -5) | false hours: mean -9%, error 9% | 0.128 0.082 0.103, 207 files
+  1,067 m (S9 to May 2019)             -12% (-31 to +8) | false hours: mean +4%, error 12% | 0.258 0.265 0.343, 185 files
+  1,375 m and deeper (S1, S3, S9)      -2% (-18 to +16) | false hours: mean +4%, error 9% | 0.102 0.111 0.124, 909 files
