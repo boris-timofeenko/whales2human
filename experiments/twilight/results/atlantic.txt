@@ -1,0 +1,33 @@
+SUNRISE, bins with 20 clicks or more: false hours mean +0.3%, error 2.1%
+  bins with whales by site: HZ 0.143 OC 0.132 NC 0.189 BC 0.120 WC 0.090 NFC 0.099 HAT 0.124 GS 0.030 BP 0.005 BS 0.017 JAX 0.011
+  VOTE all eleven        -5% (-8 to -2), one-sided p 0.0010
+  JAX, 750 m             +38% (+10 to +71), one-sided p 0.9955
+  OC, 880 m              -5% (-13 to +3), one-sided p 0.1135
+  HZ, 890 m              +1% (-7 to +9), one-sided p 0.5965
+  NC, 900 m              -7% (-13 to -1), one-sided p 0.0160
+  GS, 930 m              +12% (-6 to +30), one-sided p 0.9065
+  BP, 950 m              +23% (-26 to +78), one-sided p 0.8245
+  BC, 1000 m             -12% (-19 to -5), one-sided p 0.0005
+  WC, 1040 m             -11% (-20 to -1), one-sided p 0.0145
+  BS, 1050 m             -5% (-29 to +17), one-sided p 0.3570
+  NFC, 1110 m            -13% (-24 to -3), one-sided p 0.0045
+  HAT, 1210 m            +6% (-4 to +15), one-sided p 0.8720
+  by half hours: -4.0:0.071 -3.5:0.072 -3.0:0.071 -2.5:0.071 -2.0:0.069 -1.5:0.067 -1.0:0.069 -0.5:0.073 +0.0:0.081 +0.5:0.086 +1.0:0.090 +1.5:0.092 +2.0:0.095 +2.5:0.096 +3.0:0.098 +3.5:0.098 +4.0:0.099
+SUNRISE, bins with 1 clicks or more: false hours mean +0.3%, error 2.1%
+  all eleven             -5% (-7 to -2), one-sided p 0.0010
+SUNSET, bins with 20 clicks or more: false hours mean -0.2%, error 1.6%
+  all eleven             +6% (+3 to +9), one-sided p 1.0000
+  JAX, 750 m             +3% (-23 to +26), one-sided p 0.5700
+  OC, 880 m              +4% (-3 to +12), one-sided p 0.8780
+  HZ, 890 m              +1% (-7 to +10), one-sided p 0.6405
+  NC, 900 m              +3% (-3 to +10), one-sided p 0.8420
+  GS, 930 m              +10% (-6 to +25), one-sided p 0.8935
+  BP, 950 m              -19% (-50 to +10), one-sided p 0.0910
+  BC, 1000 m             +7% (+1 to +14), one-sided p 0.9855
+  WC, 1040 m             +10% (-1 to +19), one-sided p 0.9675
+  BS, 1050 m             +2% (-21 to +26), one-sided p 0.5565
+  NFC, 1110 m            +4% (-3 to +12), one-sided p 0.8715
+  HAT, 1210 m            +15% (+9 to +22), one-sided p 1.0000
+  by half hours: -4.0:0.073 -3.5:0.072 -3.0:0.074 -2.5:0.075 -2.0:0.077 -1.5:0.081 -1.0:0.088 -0.5:0.095 +0.0:0.097 +0.5:0.099 +1.0:0.101 +1.5:0.104 +2.0:0.104 +2.5:0.105 +3.0:0.106 +3.5:0.106 +4.0:0.105
+SUNSET, bins with 1 clicks or more: false hours mean -0.2%, error 1.6%
+  all eleven             +6% (+3 to +9), one-sided p 1.0000

@@ -6,7 +6,7 @@ def read(f):
     L=open(f).read().split('\n'); h=[x.split('_')[-1] for x in L[0].strip().split(',')[1:]]; L=[l for l in L[1:] if l.strip()]
     assert L[0][:11]=='01-May-2016'; X=np.genfromtxt([l.split(',',1)[1] for l in L],delimiter=',',dtype='f4'); a=D.datetime.strptime(L[-1].split(',')[0],'%d-%b-%Y %H:%M:%S'); assert (a-D.datetime(2016,5,1)).total_seconds()/300==len(L)-1; return h,X
 def hours(n,k,ev=0):
-    t=(np.arange(n)+.5)/12; doy=np.array([(D.date(2016,5,1)+D.timedelta(days=int(i))).timetuple().tm_yday for i in range(n//288+2)]); s=suntimes(doy.astype(float),*P[k][:2])[ev][(t//24).astype(int)]; w=(t%24-s+12)%24-12; return w,((t-w)//96).astype(int)
+    t=(np.arange(n)+.5)/12; doy=np.array([(D.date(2016,5,1)+D.timedelta(days=int(i))).timetuple().tm_yday for i in range(n//288+2)]); s=suntimes(doy.astype(float),*P[k][:2])[ev][(t//24).astype(int)]; w=(t%24-s+12)%24-12; return w,((t-w)//96).astype(int)+1   # +1: the first evening of the record begins before its first block
 WIN=((-2.5,-1.1),(-.7,0.),(.4,1.8))
 def table(y,w,b,nb):
     """sums of bins with whales and of bins with effort for before, dawn and after, per block of four days"""

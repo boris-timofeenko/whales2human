@@ -11,3 +11,7 @@
 **Vote** ([atlantic.py](atlantic.py)). A bin has whales with 20 clicks or more, the limit of the paper. Windows as in plan 4: from 42 minutes before sunrise to sunrise, against 2.5 to 1.1 h before and 0.4 to 1.8 h after, which cancels a straight slide from night to day. All eleven places together, each against itself, weighted by its dawn bins. Blocks of four days drawn anew, the same for all places. **It passes if dawn is lower at one-sided p < .025.** All eleven lie at the depths where the Gulf has the drop, so -15% or more is foreseen. If the interval excludes -10%, the drop is not a rule of the slope outside the Gulf.
 
 **No vote:** the limit of one click, sunset, each place, and whether shallower places drop more. The range of depths is too small to test the absence on 1,300 m.
+
+## Note after the score, 25 December 2026
+
+The vote passed by its letter, -5% (-8 to -2), p .001, and **it does not show a drop.** By half hours ([output](results/atlantic.txt)) the share of bins with whales is .069 to .071 through the end of the night, .073 half an hour before sunrise, .081 at sunrise and .099 four hours later. Dawn is not below the night. The curve steps up, and a bent step lies below the straight line between its sides. The windows cancel a straight slide only, which the plan did not think of. The interval leaves out -10%, so by the last sentence of the vote the drop of the Gulf is not a rule of the slope elsewhere. Only the part of the program for sunset was mended before the score (a negative number of a block), nothing in the vote.
