@@ -65,4 +65,5 @@ def cloudvote(folder):
     print()
 if __name__=='__main__':
     h,l=moon('MC'); i=int(((__import__('datetime').datetime(2011,3,19,18)-__import__('datetime').datetime(2010,1,1)).total_seconds())/300); print('check: full moon of 19 March 2011, lit %.4f'%l[i])
-    moonvote(); cloudvote(sys.argv[2])
+    moonvote()
+    if not REAL: cloudvote(sys.argv[2])

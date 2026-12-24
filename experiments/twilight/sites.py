@@ -1,0 +1,17 @@
+"""sites.py dep01_s3 out.csv [workers]: listen.py at new places (plan-3.md): own place of the sun, times close to sunrise on both sides"""
+import sys,csv,datetime as D
+import listen as L
+from concurrent.futures import ProcessPoolExecutor
+P={'s1':(27.643,-89.243),'s3':(28.011,-89.675),'s6':(28.389,-89.685)}
+DAWN=(-.6,-.45,-.3,-.15); SIDES=(-2.1,-1.5,.75,1.35)
+if __name__=='__main__':
+    dep,out=sys.argv[1:3]; la,lo=P[dep.split('_')[1]]; f=L.suntimes; L.suntimes=lambda day:f(day,la,lo)
+    F=L.files(dep); a,b=F[0][0],F[-1][0]; days=[D.datetime(a.year,a.month,a.day)+D.timedelta(days=i) for i in range((b-a).days+2)]; J=L.jobs(F,days,DAWN+SIDES); n=0
+    with open(out,'w') as h, ProcessPoolExecutor(int(sys.argv[3]) if len(sys.argv)>3 else 4) as p:
+        w=csv.writer(h)
+        for tag,when,r in p.map(L.job,J):
+            if not r: continue
+            if n==0: w.writerow(['offset_h','date',*r])
+            w.writerow([tag,when,*[round(float(v),2) for v in r.values()]]); n+=1
+            if n%50==0: h.flush()
+    print(dep,a,b,'pieces asked',len(J),'read',n)

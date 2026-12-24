@@ -1,0 +1,3 @@
+check: full moon of 19 March 2011, lit 0.9981
+moonrise nights [('GC', 120), ('MC', 113)] error of the vote 7.5% RESULT +0.2%, z 0.13, share of shifted moons as low 0.533 | by site [('GC', '+8.3% (12.3)'), ('MC', '-8.4% (6.4)')]
+moonset nights [('GC', 79), ('MC', 82)] error of the vote 6.9% RESULT +5.0%, z 0.53, share of shifted moons as low 0.683 | by site [('GC', '+2.2% (13.2)'), ('MC', '+7.6% (8.3)')]
