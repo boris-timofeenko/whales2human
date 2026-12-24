@@ -1,0 +1,11 @@
+VOTE sperm whale, 3 clicks or more   -22% (dawn 0.199, away 0.256), error 5%, one-sided p 0.0000, two-sided 0.0001, 617 days
+one or more                          -16% (dawn 0.261, away 0.309), error 4%, one-sided p 0.0001, two-sided 0.0003, 617 days
+six or more                          -27% (dawn 0.162, away 0.221), error 6%, one-sided p 0.0000, two-sided 0.0000, 617 days
+dolphins, 10 high clicks or more     +0% (dawn 0.112, away 0.112), error 9%, one-sided p 0.5080, two-sided 0.9890, 617 days
+noise_low dawn minus away -0.17 dB
+noise dawn minus away -0.14 dB
+noise_high dawn minus away -0.03 dB
+dep01_s6.csv -11% 0.310 0.348, 121 days
+dep02_s6.csv -40% 0.152 0.251, 122 days
+dep03_s6.csv -26% 0.215 0.291, 171 days
+dep04_s6.csv -16% 0.147 0.174, 203 days
