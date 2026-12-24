@@ -1,0 +1,3 @@
+hour files 72901 with a train 8415 table rows matched 8415 of 8415
+{np.str_('s1'): (11897, np.float64(0.099)), np.str_('s3'): (16930, np.float64(0.128)), np.str_('s6'): (15764, np.float64(0.166)), np.str_('s7'): (14321, np.float64(0.033)), np.str_('s9'): (13989, np.float64(0.142))}
+error from 19 false dawns 5.2%, bootstrap at a false dawn 6.0%

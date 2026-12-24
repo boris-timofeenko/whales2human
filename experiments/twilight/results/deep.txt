@@ -1,0 +1,13 @@
+hour files 72901 with a train 8415 table rows matched 8415 of 8415
+{np.str_('s1'): (11897, np.float64(0.099)), np.str_('s3'): (16930, np.float64(0.128)), np.str_('s6'): (15764, np.float64(0.166)), np.str_('s7'): (14321, np.float64(0.033)), np.str_('s9'): (13989, np.float64(0.142))}
+error from 19 false dawns 5.2%, bootstrap at a false dawn 6.0%
+VOTE S1 S3 S7 S9   -2% (-15 to +12) one-sided p 0.3965 | before 0.089 dawn 0.092 after 0.099, 1680 dawn files
+S6                 -35% (-50 to -20) one-sided p 0.0000 | before 0.177 dawn 0.096 after 0.120, 552 dawn files
+s1                 +26% (+3 to +59) one-sided p 0.9840 | before 0.071 dawn 0.109 after 0.103, 331 dawn files
+s3                 -12% (-30 to +8) one-sided p 0.1240 | before 0.136 dawn 0.116 after 0.130, 498 dawn files
+s7                 +24% (-35 to +97) one-sided p 0.7640 | before 0.032 dawn 0.034 after 0.022, 384 dawn files
+s9                 -8% (-32 to +22) one-sided p 0.2760 | before 0.099 dawn 0.103 after 0.125, 467 dawn files
+all five           -13% (-25 to -3) one-sided p 0.0080 | before 0.111 dawn 0.093 after 0.104, 2232 dawn files
+false dawns, S1 S3 S7 S9: +3 h +9% +4 h +4% +5 h +1% +6 h -4% +7 h +10% +8 h +2% +9 h -1% +10 h -3% +11 h -2% +12 h -8% +13 h +7% +14 h +2% +15 h +10% +16 h +2% +17 h +0% +18 h +3% +19 h +9% +20 h +10% +21 h +7%
+by half hours from sunrise, S1 S3 S7 S9 -4.25:0.106 -3.75:0.101 -3.25:0.101 -2.75:0.092 -2.25:0.082 -1.75:0.094 -1.25:0.087 -0.75:0.086 -0.25:0.089 +0.25:0.092 +0.75:0.103 +1.25:0.088 +1.75:0.109 +2.25:0.093 +2.75:0.112 +3.25:0.085 +3.75:0.111 +4.25:0.102
+by half hours from sunrise, S6 -4.25:0.247 -3.75:0.155 -3.25:0.242 -2.75:0.131 -2.25:0.207 -1.75:0.107 -1.25:0.169 -0.75:0.097 -0.25:0.100 +0.25:0.068 +0.75:0.140 +1.25:0.064 +1.75:0.137 +2.25:0.069 +2.75:0.143 +3.25:0.064 +3.75:0.165 +4.25:0.045
