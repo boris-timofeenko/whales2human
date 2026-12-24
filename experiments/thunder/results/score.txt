@@ -1,0 +1,5 @@
+days with 30 strikes or more {'DT': 98, 'GC': 112, 'MC': 161} error 7.3% of the mean share 0.186, middle +0.6%
+VOTE lightning within 15 km, 30 strikes or more: -0.4%, error 7.5%, two-sided p 0.9594, 252 days {'DT': (np.float64(1.4), 55), 'GC': (np.float64(10.5), 84), 'MC': (np.float64(-4.0), 113)}
+100 strikes or more: -15.5%, error 13.0%, two-sided p 0.2394, 82 days {'DT': (np.float64(-43.4), 17), 'GC': (np.float64(-0.4), 26), 'MC': (np.float64(-14.3), 39)}
+10 or more: -0.7%, error 5.8%, two-sided p 0.9277, 442 days {'DT': (np.float64(-9.7), 117), 'GC': (np.float64(8.6), 135), 'MC': (np.float64(-2.7), 190)}
+control: 1,000 strikes 60 to 120 km away, none near: +20.0%, error 14.6%, two-sided p 0.1970, 66 days {'DT': (np.float64(27.0), 13), 'GC': (np.float64(32.7), 23), 'MC': (np.float64(10.5), 30)}

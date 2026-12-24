@@ -1,0 +1,3 @@
+33 tags, 42035 meetings expected by an even spread; at the true delay -2.08% (95% over tags -5.12 to +1.11), lowest within 2% -2.52% 
+33 tags, 41735 meetings expected by an even spread; at the true delay -11.51% (95% over tags -13.99 to -8.70), lowest within 2% -11.51% planted
+33 tags, 41944 meetings expected by an even spread; at the true delay -4.94% (95% over tags -7.63 to -1.86), lowest within 2% -4.94% planted
