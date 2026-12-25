@@ -1,0 +1,8 @@
+712 m                               299 days  dawn 0.155 sides 0.238  -35%  as low or lower in 0 of 400 deals
+1,375 m and deeper                  890 days  dawn 0.229 sides 0.251  -8%  as low or lower in 1 of 400 deals
+difference -26 points, as low or lower in 0 of 400 deals
+712 m, pieces under -60 dB noise    176 days  dawn 0.237 sides 0.325  -27%  as low or lower in 0 of 200 deals
+deep, pieces under -60 dB noise     573 days  dawn 0.282 sides 0.314  -10%  as low or lower in 0 of 200 deals
+712 m, pieces without dolphins      292 days  dawn 0.144 sides 0.215  -33%  as low or lower in 0 of 200 deals
+deep, pieces without dolphins       851 days  dawn 0.213 sides 0.232  -8%  as low or lower in 2 of 200 deals
+685 m (S6, sides 3 hours away)      617 days  dawn 0.199 sides 0.256  -22%  as low or lower in 0 of 400 deals

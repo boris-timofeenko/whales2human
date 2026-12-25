@@ -1,0 +1,8 @@
+S6 685 m, sides 3 h away     -22% (-31 to -13)
+S3 712 m                     -35% (-45 to -27)
+MC 980 m, seen first         -20% (-24 to -17)
+GC 1100 m, seen first        -19% (-25 to -13)
+DT 1300 m, seen first        +11% (+1 to +21)
+S3 1375 m                    -9% (-17 to -1)
+S1 1413 m                    -11% (-23 to -0)
+S1 2148 m                    -6% (-17 to +8)
