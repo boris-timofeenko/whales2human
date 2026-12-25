@@ -1,0 +1,14 @@
+VOTE 3 clicks or more    before 0.240 dawn 0.211 after 0.254, 1189 days | both sides -15% (error 3%) p 0.0000; before -12% (error 4%) p 0.0003; after -17% (error 4%) p 0.0000; 
+1 or more                before 0.296 dawn 0.277 after 0.313, 1189 days | both sides -9% (error 2%) p 0.0001; before -6% (error 3%) p 0.0172; after -11% (error 3%) p 0.0002; 
+6 or more                before 0.189 dawn 0.172 after 0.202, 1189 days | both sides -12% (error 3%) p 0.0000; before -9% (error 4%) p 0.0133; after -15% (error 4%) p 0.0002; 
+dolphins                 before 0.211 dawn 0.134 after 0.051, 1189 days | both sides +2% (error 6%) p 0.6298; before -37% (error 6%) p 0.0000; after +163% (error 20%) p 1.0000; 
+noise_low before, dawn, after dB: -69.97 -70.04 -70.30
+noise before, dawn, after dB: -61.92 -62.03 -62.43
+noise_high before, dawn, after dB: -62.77 -62.89 -62.97
+dep01_s1.csv             before 0.214 dawn 0.219 after 0.240, 131 days | both sides -3% (error 6%) p 0.3301; before +3% (error 8%) p 0.6626; after -9% (error 9%) p 0.1948; 
+dep01_s3.csv             before 0.350 dawn 0.237 after 0.325, 117 days | both sides -30% (error 8%) p 0.0000; before -32% (error 9%) p 0.0001; after -27% (error 11%) p 0.0044; 
+dep02_s1.csv             before 0.096 dawn 0.109 after 0.176, 182 days | both sides -20% (error 11%) p 0.0338; before +13% (error 18%) p 0.7592; after -38% (error 14%) p 0.0024; 
+dep02_s3.csv             before 0.168 dawn 0.103 after 0.179, 182 days | both sides -41% (error 11%) p 0.0001; before -39% (error 12%) p 0.0003; after -43% (error 14%) p 0.0010; 
+dep03_s1.csv             before 0.339 dawn 0.311 after 0.325, 183 days | both sides -6% (error 6%) p 0.1773; before -8% (error 8%) p 0.1728; after -4% (error 7%) p 0.3022; 
+dep03_s3.csv             before 0.292 dawn 0.301 after 0.306, 183 days | both sides +1% (error 4%) p 0.5688; before +3% (error 7%) p 0.6518; after -2% (error 4%) p 0.3513; 
+dep04_s3.csv             before 0.251 dawn 0.207 after 0.249, 211 days | both sides -17% (error 6%) p 0.0017; before -18% (error 7%) p 0.0044; after -17% (error 8%) p 0.0137; 

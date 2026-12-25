@@ -1,0 +1,4 @@
+712 m                -35% (-44 to -26), before 0.239 dawn 0.155 after 0.236, 299 days
+1,375 m and deeper   -8% (-14 to -3), before 0.240 dawn 0.229 after 0.260, 890 days
+VOTE 1, hole at 712 m: one-sided p 0.0000
+VOTE 2, 712 m falls more than the deep places: -26 points (-37 to -16), one-sided p 0.0000
